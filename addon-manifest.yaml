@@ -1,0 +1,8 @@
+AddonId: FavoriteHotkey
+Type: Generic
+Name: Favorite Hotkey
+Author: DraKmuR
+ShortDescription: Add or remove the selected game from Favorites with a configurable hotkey.
+InstallerManifestUrl: https://raw.githubusercontent.com/PhalanXdarKen/FavoriteHotkey/main/installer.yaml
+SourceUrl: https://github.com/PhalanXdarKen/FavoriteHotkey
+Tags: ['favorites', 'hotkey', 'shortcut']
